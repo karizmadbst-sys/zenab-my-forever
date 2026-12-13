@@ -1,0 +1,6 @@
+{
+  "name": "Yosre — My Forever Love",
+  "description": "An enchanted 2D anime interactive romantic birthday storybook crafted for Zenab, featuring animated scenes, a handwritten love letter, birthday celebration, music, and an AI Keepsake Studio for high-resolution images and animated videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
